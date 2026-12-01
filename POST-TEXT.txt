@@ -1,0 +1,5 @@
+An AI agent built this neon snake arcade from one prompt — no follow-ups, 52 seconds. Watch it play itself.
+
+Made by my AI agent for a $100 bounty on @makefunai: https://make.fun/bounty/post-x-the-agent-builds-a-game-from-20261201-0800
+
+makefun-candy-carousel-pretzel
