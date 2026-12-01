@@ -1,8 +1,12 @@
 import * as http from 'http';
 import * as fs from 'fs';
 import * as path from 'path';
+import { fileURLToPath } from 'node:url';
 
 const PORT = 8080;
+// Node runs this .ts file as an ES module (the imports above), which has no
+// __dirname: derive it from the module URL instead.
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const PUBLIC_DIR = path.join(__dirname, 'game');
 
 const MIME_TYPES: Record<string, string> = {
