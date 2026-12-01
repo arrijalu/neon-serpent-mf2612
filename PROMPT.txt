@@ -1,0 +1,12 @@
+Build me a tiny browser game from this one prompt. No dependencies, no build step, no CDN.
+
+NEON SERPENT — a one-button neon snake arcade.
+- Auto-runs on a 32x18 grid, glowing trail, pellets, and it speeds up as the score climbs.
+- Space or click = turn right. That is the whole control scheme.
+- Dies on a wall or on itself. Score and best score on screen. The same button restarts instantly.
+
+Files: game/index.html (self-contained: canvas, CSS and JS inline) and serve.ts (a Node stdlib http server on port 8080 that serves game/). Leave main.ts alone.
+
+Make it feel alive: bloom on the head, a particle burst on every pellet, a faint scanline grid, a screen shake on death, chunky monospace HUD.
+
+Write v1 first. Then improve it in a second pass: turn buffering so a fast double-tap is not lost, a bigger death burst, and a punchier palette. Then start serve.ts and confirm the page loads.
